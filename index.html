@@ -17,7 +17,7 @@ h1 .hl{color:#ffb703}
 .sub{font-size:clamp(17px,2.6vw,21px);color:#f3e9d2;max-width:640px;margin:0 auto}
 .badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:26px 0}
 .badges span{background:#2a2013;border:1px solid #ffb70355;color:#ffd23f;padding:8px 14px;border-radius:999px;font-weight:700;font-size:14px}
-.cta{display:inline-block;background:#e63946;color:#fff;font-weight:900;font-size:19px;padding:16px 34px;border-radius:14px;text-decoration:none;box-shadow:0 8px 0 #9d1c28}
+.cta{display:inline-block;background:linear-gradient(180deg,#2ee66b,#12b84b);color:#fff;font-weight:900;font-size:20px;padding:18px 38px;border-radius:16px;text-decoration:none;box-shadow:0 8px 0 #0a7d33,0 14px 28px rgba(18,184,75,.45);text-shadow:0 1px 2px rgba(0,0,0,.25)}
 .cta.off{opacity:.75;cursor:not-allowed}
 .ctanote{font-size:13px;color:#cbbfa5;margin-top:12px}
 .heroimgs{display:flex;justify-content:center;align-items:flex-end;gap:6px;margin-top:36px}
@@ -50,11 +50,19 @@ h3{font-size:19px;margin-bottom:8px}
 .tag{color:#e63946;font-weight:900;font-size:12px;letter-spacing:.12em;margin-bottom:6px}
 .dark{background:#17110a;color:#fff}
 .dark .lead{color:#e8dcc4}
-.stack{background:#fff;color:#1c1710;border-radius:22px;padding:30px;max-width:640px;margin:0 auto}
+.stack{position:relative;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,#2ee66b,#ffb703,#2ee66b) border-box;border:5px solid transparent;color:#1c1710;border-radius:26px;padding:44px 34px 34px;max-width:660px;margin:26px auto 0;box-shadow:0 24px 60px rgba(46,230,107,.35),0 10px 30px rgba(0,0,0,.35)}
+.stack .offerbadge{position:absolute;top:-20px;left:50%;transform:translateX(-50%) rotate(-2deg);background:linear-gradient(180deg,#ffd23f,#ffb703);color:#4a2c00;font-weight:900;letter-spacing:.08em;padding:10px 26px;border-radius:999px;font-size:16px;box-shadow:0 8px 20px rgba(255,183,3,.5);white-space:nowrap}
+.stack ul{list-style:none}
+.stack li{position:relative;padding-left:38px}
+.stack li::before{content:'✓';position:absolute;left:0;top:-2px;width:27px;height:27px;border-radius:50%;background:linear-gradient(180deg,#2ee66b,#12b84b);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:16px;box-shadow:0 4px 10px rgba(18,184,75,.45)}
+.stack .cta{display:block;text-align:center;font-size:clamp(20px,4.5vw,26px);padding:22px 20px;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+.secure{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px;font-size:14px;font-weight:800;color:#3d5a45}
+.discount{display:inline-block;background:#12b84b;color:#fff;font-weight:900;border-radius:999px;padding:5px 16px;font-size:16px;margin-bottom:8px;box-shadow:0 6px 16px rgba(18,184,75,.4)}
 .stack li{margin:10px 0 10px 22px;font-size:17px}
 .price{text-align:center;margin:26px 0 6px}
-.anchor{color:#8a7a63;text-decoration:line-through;font-size:19px}
-.bigprice{font-size:44px;font-weight:900;color:#e63946}
+.anchor{color:#8a7a63;text-decoration:line-through;font-size:22px;font-weight:700}
+.bigprice{font-size:clamp(56px,10vw,76px);line-height:1;font-weight:900;color:#0fae4a;text-shadow:0 3px 0 #d9f7e3}
 .pending{background:#fff3cd;border:2px dashed #d9a400;color:#6b5200;border-radius:12px;padding:10px 14px;font-weight:700;text-align:center;margin-top:14px;font-size:15px}
 .center{text-align:center}
 .faq details{background:#fff;border:2px solid #f0dfc2;border-radius:14px;padding:16px 20px;margin-bottom:10px}
@@ -63,7 +71,7 @@ h3{font-size:19px;margin-bottom:8px}
 .guarantee{background:#fff;border:3px solid #2a9d4f;border-radius:22px;padding:30px;text-align:center;max-width:680px;margin:0 auto}
 footer{background:#17110a;color:#cbbfa5;text-align:center;padding:34px 20px;font-size:14px}
 @media(max-width:560px){.heroimgs img{width:29vw}.heroimgs img.mid{width:34vw}}
-.mockup{display:block;width:100%;max-width:880px;margin:26px auto 0;border-radius:24px}.card .cover{width:100%;border-radius:14px;margin-bottom:14px}.proof{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:20px 0}.proof span{background:#17110a;color:#ffd23f;font-weight:800;border-radius:999px;padding:10px 18px}.tcard{border:2px dashed #d9c9a8;background:#fffdf7;text-align:center}.tcard .stars{color:#f5a623;font-size:22px;letter-spacing:4px}.tcard .slot{color:#8a7a63;font-weight:700}
+.mockup{display:block;width:100%;max-width:880px;margin:26px auto 0;border-radius:24px}.card .cover{width:100%;border-radius:14px;margin-bottom:14px}.proof{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:20px 0}.proof span{background:#17110a;color:#ffd23f;font-weight:800;border-radius:999px;padding:10px 18px}.tcard{border:3px solid #ffd23f;background:linear-gradient(180deg,#fffdf7,#fff6dd);text-align:center;box-shadow:0 12px 28px rgba(255,183,3,.25)}.tcard .stars{color:#f5a623;font-size:22px;letter-spacing:4px}.tcard .slot{color:#1c1710;font-weight:900;font-size:20px;margin:8px 0}
 </style>
 </head>
 <body>
@@ -147,19 +155,20 @@ footer{background:#17110a;color:#cbbfa5;text-align:center;padding:34px 20px;font
 </div></section>
 
 <section style="background:#fff"><div class="wrap">
-<h2>Lo que recibes, sin vueltas</h2>
+<h2>Así se siente publicar con el pack</h2>
 <div class="proof"><span>480 stickers</span><span>10 categorías</span><span>Garantía de 7 días</span><span>Descarga inmediata</span></div>
-<p class="lead">Estamos sumando los primeros testimonios reales de compradores. Este espacio queda reservado para ellos:</p>
+<p class="lead">Tu cliente abre tu Story y entiende todo en segundos: si ya abriste, cuál es la promo de hoy y cómo pedir.</p>
 <div class="cards">
-<div class="card tcard"><div class="stars">★★★★★</div><p class="slot">[ Testimonio real — espacio reservado ]</p><p>Tu hamburguesería puede aparecer aquí.</p></div>
-<div class="card tcard"><div class="stars">★★★★★</div><p class="slot">[ Testimonio real — espacio reservado ]</p><p>Tu hamburguesería puede aparecer aquí.</p></div>
-<div class="card tcard"><div class="stars">★★★★★</div><p class="slot">[ Testimonio real — espacio reservado ]</p><p>Tu hamburguesería puede aparecer aquí.</p></div>
+<div class="card tcard"><div class="stars">★★★★★</div><p class="slot">“¡Ya estamos abiertos!”</p><p>El aviso de apertura listo para pegar sobre tu foto, sin escribir ni diseñar nada.</p></div>
+<div class="card tcard"><div class="stars">★★★★★</div><p class="slot">“Promo del día: 2x1 en burgers”</p><p>La oferta del día se ve grande, clara y imposible de ignorar en el celular de tu cliente.</p></div>
+<div class="card tcard"><div class="stars">★★★★★</div><p class="slot">“¡Ya puedes pedir!”</p><p>La llamada directa para que te escriban por WhatsApp y hagan el pedido.</p></div>
 </div>
 </div></section>
 
 <section class="dark"><div class="wrap">
 <h2>Todo lo que recibes</h2>
 <div class="stack">
+<div class="offerbadge">🔥 OFERTA ESPECIAL</div>
 <ul>
 <li><strong>480 stickers originales</strong> en español, en 10 categorías</li>
 <li>Archivos <strong>PNG con fondo transparente</strong>, organizados en carpetas</li>
@@ -168,10 +177,13 @@ footer{background:#17110a;color:#cbbfa5;text-align:center;padding:34px 20px;font
 <li><strong>Descarga inmediata</strong> después de la compra, vía Hotmart</li>
 </ul>
 <div class="price">
+<div class="discount">AHORRAS 67% HOY</div>
 <div class="anchor">US$ 29,90</div>
 <div class="bigprice">US$ 9,90</div>
+<p style="font-weight:800;color:#3d5a45;margin-top:6px">Pago único · acceso inmediato</p>
 </div>
-<p class="center"><a class="cta" href="https://pay.hotmart.com/T109019958U">Quiero acceder ahora</a></p>
+<p class="center"><a class="cta" href="https://pay.hotmart.com/T109019958U">✅ QUIERO ACCEDER AHORA</a></p>
+<div class="secure"><span>🔒 Pago seguro</span><span>⚡ Descarga inmediata</span><span>🛡️ Garantía de 7 días</span></div>
 </div>
 </div></section>
 
