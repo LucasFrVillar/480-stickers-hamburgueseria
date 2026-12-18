@@ -254,5 +254,21 @@ document.addEventListener('DOMContentLoaded',function(){
 <p>Compra protegida por Hotmart · Garantía de 7 días</p>
 <p>© 2026 — Todos los derechos reservados.</p>
 </footer>
+<script>
+(function(){
+  var keep=['utm_source','utm_campaign','utm_medium','utm_content','utm_term','xcod','fbclid','src','sck'];
+  var params=new URLSearchParams(window.location.search);
+  var pass=new URLSearchParams();
+  keep.forEach(function(k){var v=params.get(k); if(v) pass.set(k,v);});
+  if(!pass.toString()) return;
+  document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach(function(a){
+    try{
+      var url=new URL(a.href);
+      pass.forEach(function(v,k){ if(!url.searchParams.has(k)) url.searchParams.set(k,v); });
+      a.href=url.toString();
+    }catch(e){}
+  });
+})();
+</script>
 </body>
 </html>
